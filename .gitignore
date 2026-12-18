@@ -1,0 +1,15 @@
+# Local MATLAB preferences, temporary files, and editor backups
+/tmp/
+*.asv
+*.m~
+matlab_crash_dump*
+
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+*.pem
+
+.DS_Store
+Thumbs.db
+*.bak
